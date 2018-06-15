@@ -14,7 +14,7 @@ The trip is divided into segments and sorted by date and time. The customer can 
 
 The travel folder can be accessed via the app menu "Profile".
 
-The MASAI Concierge App is available for versions Android > 5.
+_**The MASAI Concierge App is available for versions Android > 5**_.
 
 If the app is installed on multiple devices, they are synchronized.
 
