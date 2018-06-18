@@ -1,4 +1,6 @@
 # About the App
+![MASAI MOBILITY](https://github.com/MASAICommunity/MASAI-concierge-android-app/blob/master/Images_Android/Masai%20mobility.png)
+
 
 The MASAI Concierge App allows the user to manage all relevant trip information in just one app. All bookings are listed in the app. The user can directly view the details of the respective trip sections. 
 
